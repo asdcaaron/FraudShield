@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/main.tsx","./src/types.ts","./src/components/alertdetailpanel.tsx","./src/components/alertsqueue.tsx","./src/components/dispositionform.tsx","./src/components/kpibar.tsx","./src/components/login.tsx"],"version":"5.9.3"}

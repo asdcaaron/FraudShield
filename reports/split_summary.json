@@ -1,0 +1,51 @@
+{
+  "dataset_version": "sparkov-test-v1",
+  "ratios": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "quality_audit": {
+    "rows_total": 555719,
+    "null_critical": 0,
+    "duplicate_trans_num": 0,
+    "non_positive_amount": 0,
+    "out_of_range_coords": 0,
+    "fraud_rows": 2145,
+    "fraud_rate": 0.0038598644278853163,
+    "dropped_null_or_unparseable": 0,
+    "dropped_non_positive_amount": 0,
+    "dropped_duplicate_trans_num": 0,
+    "dropped_out_of_range_coords": 0,
+    "rows_after_clean": 555719,
+    "fraud_rows_after_clean": 2145,
+    "fraud_rate_after_clean": 0.0038598644278853163
+  },
+  "train": {
+    "rows": 389003,
+    "fraud_rows": 1776,
+    "fraud_rate": 0.004565517489582342,
+    "start": "2020-06-21 12:14:25+00:00",
+    "end": "2020-11-20 18:25:35+00:00",
+    "unique_cards": 922,
+    "cold_start_rows": 922
+  },
+  "val": {
+    "rows": 83358,
+    "fraud_rows": 283,
+    "fraud_rate": 0.003394995081455889,
+    "start": "2020-11-20 18:26:42+00:00",
+    "end": "2020-12-13 20:01:30+00:00",
+    "unique_cards": 909,
+    "cold_start_rows": 1
+  },
+  "test": {
+    "rows": 83358,
+    "fraud_rows": 86,
+    "fraud_rate": 0.0010316946183929556,
+    "start": "2020-12-13 20:01:56+00:00",
+    "end": "2020-12-31 23:59:34+00:00",
+    "unique_cards": 909,
+    "cold_start_rows": 1
+  }
+}
